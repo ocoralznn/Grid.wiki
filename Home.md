@@ -1,1 +1,8 @@
-Welcome to the Grid wiki!
+# Goals
+Minecraft has a persistent issue that often goes unnoticed by many players: the lack of utility of numerous items within the game. Over time, certain items have become forgotten, relegated to obscurity within players' inventories, while others are frustratingly difficult to obtain despite their seemingly simple composition and utility. One of Grid's primary objectives is to address this imbalance in gameplay through strategic modification to many of Minecraft's recipes.
+
+Delving deeper into the problem, it becomes evident that certain items within Minecraft serve little to no practical purpose, leading players to overlook them entirely. Examples include items such as Feathers, Popped Chorus Fruit, Flint, Rabbit Hide, and Prismarine Crystals. These items, while obtainable in the game, lack meaningful applications, resulting in their accumulation without purpose or significance.
+
+Furthermore, there exist items within Minecraft whose acquisition proves disproportionately challenging relative to their inherent simplicity and usefulness. Items such as Saddles, Name Tags, Horse Armor, and Chainmail Armor fall into this category. Despite their fundamental roles in gameplay — such as enhancing transportation or customizing gameplay — they remain elusive, requiring excessive time and effort to obtain.
+
+In response to these challenges, Grid intervenes, introducing a series of modifications and additions to address the imbalance. By implementing new recipes for traditionally rare items and repurposing seemingly useless items as ingredients for more valuable crafts, Grid breathes new life into Minecraft's inventory system. With these enhancements, players can expect a more balanced and rewarding gameplay experience, where every item holds significance and every crafting decision contributes to the richness of the Minecraft universe.

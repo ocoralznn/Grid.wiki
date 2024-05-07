@@ -1,0 +1,2 @@
+# License Information:
+This project is licensed under the Creative Commons Attribution-NonCommercial (CC BY-NC) license. You are free to download, share, and use the software for non-commercial purposes, provided proper attribution is given to the original author. However, modifications, adaptations, or derivative works are not allowed under this license. For details about the license terms, please refer to the [full license text](https://creativecommons.org/licenses/by-nc/4.0/).

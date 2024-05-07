@@ -25,7 +25,7 @@ To address the challenge of finding desired paintings, it is now possible to cra
 *This is an illustrative image. Grid does not add any kind of custom texture. The used asset is from [Visual Paintings](https://modrinth.com/resourcepack/visual-paintings).*
 
 ## Rods, Sticks and Handles
-Despite sticks being ubiquitous in Minecraft, it can be tiresome to gather them. Therefore, it's now possible to use alternative items as substitutes for sticks in various recipes.
+Despite sticks being ubiquitous in Minecraft, it can be tiresome to gather them. Therefore, it's now possible to use [alternative items](#alternative-items) as substitutes for sticks in [various recipes](#affected_recipes).
 
 ### Alternative items
 - [Bamboo](https://minecraft.wiki/w/Bamboo)

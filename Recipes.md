@@ -1,6 +1,36 @@
 # Crafting
 Grid revolutionizes Minecraft's crafting recipes with a focus on player experience and logical calculations. Gone are the days of inefficient crafting; Grid introduces quality-of-life improvements by reimagining recipes based on player experience and logical considerations. For instance, the vanilla Minecraft recipe for trapdoors yields only two units, but with Grid, players can expect a more intuitive crafting experience, where the size and quantity of ingredients directly correlate to the output. With Grid, crafting becomes a more streamlined and logical process, enhancing the overall gameplay experience for all players.
 
+## Doors and Trapdoors 
+The quantity of the resulting doors and trapdoors in recipes made from blocks has been adjusted based on calculations of the quantity/size of the blocks used in the recipe.
+
+![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/gen_doors_from_block.png) ![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/gen_trapdoors_from_block.png)
+
+## Stairs
+The quantity of the resulting stairs in recipes has been adjusted based on calculations of the quantity/size of the blocks used in the recipe.
+
+![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/gen_stair_recipe.png)
+
+## Hanging Signs
+The quantity of resulting hanging sign recipes has been adjusted based on a logical comparison with regular signs.
+A standard sign recipe utilizes 6 planks and yields 3 signs. While hanging sign recipes use 6 stripped logs, which results in 4 planks per log. Consequently, it has been calculated that the resulting quantity of hanging signs should be 12.
+
+![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/oak_hanging_sign.png)
+
+## Paintings
+To address the challenge of finding desired paintings, it is now possible to craft a specific painting using various combinations of dyes.
+
+![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/gen_painting_recipe.png)
+
+*This is an illustrative image. Grid does not add any kind of custom texture. The used asset is from [Visual Paintings](https://modrinth.com/resourcepack/visual-paintings).*
+
+## Rods, Sticks and Handles
+Despite sticks being ubiquitous in Minecraft, it can be tiresome to gather them. Therefore, it's now possible to use alternative items as substitutes for sticks in various recipes.
+
+![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/gen_sword_recipe.png) ![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/gen_pickaxe_recipe.png) ![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/gen_axe_recipe.png)
+![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/gen_shovel_recipe.png) ![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/gen_hoe_recipe.png)
+
+
 # Smelting, Blasting and Smoking
 Grid enhances inventory management in Minecraft by introducing smelting, blasting, and smoking recipes that allow for the simultaneous modification of multiple items. Unlike vanilla Minecraft, where smelting ores is a one-by-one process, Grid streamlines this task by enabling players to smelt raw ore blocks directly into the actual ore blocks, albeit with a slight time delay as compensation. This innovation not only saves time but also promotes efficient inventory management, empowering players to focus on exploration and crafting without the burden of tedious, manual processes.
 

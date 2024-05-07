@@ -28,21 +28,48 @@ To address the challenge of finding desired paintings, it is now possible to cra
 Despite sticks being ubiquitous in Minecraft, it can be tiresome to gather them. Therefore, it's now possible to use alternative items as substitutes for sticks in various recipes.
 
 ### Alternative items
-- Bamboo
-- Bone
-- Blaze Rod
-- Breeze Rod
-- Stick
+- [Bamboo](https://minecraft.wiki/w/Bamboo)
+- [Bone](https://minecraft.wiki/w/Bone)
+- [Blaze Rod](https://minecraft.wiki/w/Blaze_Rod)
+- [Breeze Rod](https://minecraft.wiki/w/Breeze_Rod)
+- [Stick](https://minecraft.wiki/w/Stick)
 
 ### Affected recipes
 - *Axes*
-- Brush
+  - [Diamond Axe](https://minecraft.wiki/w/Diamond_Axe)
+  - [Golden Axe](https://minecraft.wiki/w/Golden_Axe)
+  - [Iron Axe](https://minecraft.wiki/w/Iron_Axe)
+  - [Stone Axe](https://minecraft.wiki/w/Stone_Axe)
+  - [Wooden Axe](https://minecraft.wiki/w/Wooden_Axe)
+- [Brush](https://minecraft.wiki/w/Brush)
 - *Campfires*
-- Fishing Rod
+  - [Campfire](https://minecraft.wiki/w/Campfire)
+  - [Soul Campfire](https://minecraft.wiki/w/Soul_Campfire)
+- [Fishing Rod](https://minecraft.wiki/w/Fishing_Rod)
 - *Hoes*
+  - [Diamond Hoe](https://minecraft.wiki/w/Diamond_Hoe)
+  - [Golden Hoe](https://minecraft.wiki/w/Golden_Hoe)
+  - [Iron Hoe](https://minecraft.wiki/w/Iron_Hoe)
+  - [Stone Hoe](https://minecraft.wiki/w/Stone_Hoe)
+  - [Wooden Hoe](https://minecraft.wiki/w/Wooden_Hoe)
 - *Pickaxes*
+  - [Diamond Pickaxe](https://minecraft.wiki/w/Diamond_Pickaxe)
+  - [Golden Pickaxe](https://minecraft.wiki/w/Golden_Pickaxe)
+  - [Iron Pickaxe](https://minecraft.wiki/w/Iron_Pickaxe)
+  - [Stone Pickaxe](https://minecraft.wiki/w/Stone_Pickaxe)
+  - [Wooden Pickaxe](https://minecraft.wiki/w/Wooden_Pickaxe)
 - *Shovels*
+  - [Diamond Shovel](https://minecraft.wiki/w/Diamond_Shovel)
+  - [Golden Shovel](https://minecraft.wiki/w/Golden_Shovel)
+  - [Iron Shovel](https://minecraft.wiki/w/Iron_Shovel)
+  - [Stone Shovel](https://minecraft.wiki/w/Stone_Shovel)
+  - [Wooden Shovel](https://minecraft.wiki/w/Wooden_Shovel)
 - *Swords*
+  - [Diamond Sword](https://minecraft.wiki/w/Diamond_Sword)
+  - [Golden Sword](https://minecraft.wiki/w/Golden_Sword)
+  - [Iron Sword](https://minecraft.wiki/w/Iron_Sword)
+  - [Stone Sword](https://minecraft.wiki/w/Stone_Sword)
+  - [Wooden Sword](https://minecraft.wiki/w/Wooden_Sword)
 
 ![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/gen_sword_recipe.png) ![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/gen_pickaxe_recipe.png) ![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/gen_axe_recipe.png) ![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/gen_shovel_recipe.png) ![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/gen_hoe_recipe.png) ![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/fishing_rod.png) ![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/campfire.png) ![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/soul_campfire.png) ![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/brush.png)
 

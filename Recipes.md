@@ -27,8 +27,24 @@ To address the challenge of finding desired paintings, it is now possible to cra
 ## Rods, Sticks and Handles
 Despite sticks being ubiquitous in Minecraft, it can be tiresome to gather them. Therefore, it's now possible to use alternative items as substitutes for sticks in various recipes.
 
-![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/gen_sword_recipe.png) ![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/gen_pickaxe_recipe.png) ![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/gen_axe_recipe.png)
-![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/gen_shovel_recipe.png) ![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/gen_hoe_recipe.png)
+### Alternative items
+- Bamboo
+- Bone
+- Blaze Rod
+- Breeze Rod
+- Stick
+
+### Affected recipes
+- *Axes*
+- Brush
+- *Campfires*
+- Fishing Rod
+- *Hoes*
+- *Pickaxes*
+- *Shovels*
+- *Swords*
+
+![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/gen_sword_recipe.png) ![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/gen_pickaxe_recipe.png) ![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/gen_axe_recipe.png) ![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/gen_shovel_recipe.png) ![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/gen_hoe_recipe.png) ![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/fishing_rod.png) ![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/campfire.png) ![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/soul_campfire.png) ![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/brush.png)
 
 
 # Smelting, Blasting and Smoking

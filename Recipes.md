@@ -109,6 +109,26 @@ Also for consistency with the copper door and trapdoors, we've added a recipe us
 
 ![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/iron_door_from_iron_block.png) ![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/iron_trapdoor_from_iron_block.png)
 
+## Jukebox
+A fun decorative block that incorporates a diamond into its recipe, mirroring its real-life counterpart, which uses a small diamond tip to play records. To retain the diamond requirement while making the block "less valuable", we've adjusted the recipe to yield 8 jukeboxes.
+
+![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/jukebox.png)
+
+## Lodestone
+Similarly to the Jukebox, we didn't want to remove the netherite ingot from the recipe. Therefore, we adjusted the recipe to yield 8 lodestones instead.
+
+![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/lodestone.png)
+
+## Name Tag
+A useful item that not only allows for indentifying your in-game companions, but also prevents named entities from despawning. Previously obtainable only through chests in structures, we've added a crafting recipe that maintains its rarity while making it slightly more accessible than before.
+
+![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/name_tag.png)
+
+## Nether Wart
+While it was possible to craft a nether wart block using 9 nether warts, it wasn't possible to reverse this process. We've added a recipe to address this inconsistency.
+
+![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/nether_wart.png)
+
 # Smelting, Blasting and Smoking
 Grid enhances inventory management in Minecraft by introducing smelting, blasting, and smoking recipes that allow for the simultaneous modification of multiple items. Unlike vanilla Minecraft, where smelting ores is a one-by-one process, Grid streamlines this task by enabling players to smelt raw ore blocks directly into the actual ore blocks, albeit with a slight time delay as compensation. This innovation not only saves time but also promotes efficient inventory management, empowering players to focus on exploration and crafting without the burden of tedious, manual processes.
 

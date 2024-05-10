@@ -97,8 +97,17 @@ A highly useful item but rarely found in the game. Now, using Sculk, you can sto
 ## Detector Rail
 A frequently overlooked item in the game, yet incredibly useful. Now, you can use any pressure plate instead of just stone pressure plates in its recipe.
 
-![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/detector_rail_using_iron_pressure_plate.png)
-![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/detector_rail_using_iron_pressure_plate.png)
+![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/detector_rail_using_iron_pressure_plate.png) ![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/detector_rail_using_oak_pressure_plate.png) ![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/detector_rail_using_stone_pressure_plate.png)
+
+## Iron Bars
+Maintaining consistency with copper grates, we've added a recipe that allows for crafting iron bars using iron blocks. Additionally, we've adapted the recipe that uses items to match the format of the copper grates recipe.
+
+![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/iron_bars_from_iron_block.png) ![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/iron_bars_from_iron_ingot.png)
+
+## Iron Door and Iron Trapdoors
+Also for consistency with the copper door and trapdoors, we've added a recipe using iron blocks. Additionally, we've adjusted the quantity of resulting doors and trapdoors in the recipes using iron ingots.
+
+![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/iron_door_from_iron_block.png) ![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/iron_trapdoor_from_iron_block.png)
 
 # Smelting, Blasting and Smoking
 Grid enhances inventory management in Minecraft by introducing smelting, blasting, and smoking recipes that allow for the simultaneous modification of multiple items. Unlike vanilla Minecraft, where smelting ores is a one-by-one process, Grid streamlines this task by enabling players to smelt raw ore blocks directly into the actual ore blocks, albeit with a slight time delay as compensation. This innovation not only saves time but also promotes efficient inventory management, empowering players to focus on exploration and crafting without the burden of tedious, manual processes.

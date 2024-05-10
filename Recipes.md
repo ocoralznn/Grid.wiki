@@ -58,6 +58,48 @@ Given the abundance of items with limited utility in the game, we've introduced 
 
 ![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/white_dye.png) ![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/light_gray_dye.png) ![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/gray_dye.png) ![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/black_dye_from_charcoal.png) ![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/black_dye_from_coal.png) ![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/brown_dye.png) ![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/red_dye_from_nether_wart.png) ![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/red_dye_from_redstone.png) ![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/orange_dye.png) ![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/yellow_dye.png) ![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/lime_dye.png) ![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/green_dye.png) ![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/cyan_dye.png) ![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/blue_dye.png) ![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/light_blue_dye.png) ![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/pink_dye.png) ![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/magenta_dye.png) ![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/purple_dye.png) ![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/moss_dye.png)
 
+## Chainmail Armor
+Often seen as more of a decorative armor due to its limited protection, chainmail armor was previously only obtainable from mobs wearing it. We've addressed this by adding a crafting recipe for chainmail armor, allowing players to acquire it through crafting as well.
+
+![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/chainmail_helmet.png) ![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/chainmail_chestplate.png) ![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/chainmail_leggings.png) ![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/chainmail_boots.png)
+
+## Copper Bulbs
+This recipe, for some reason, yields 4 bulbs while only using 3 blocks in its composition. We've adjusted the quantity of blocks and other materials in the recipe to ensure consistency.
+
+![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/copper_bulb.png)
+
+## Copper Doors and Copper Trapdoors
+We've decided to reintroduce the recipes that utilizes copper blocks, which had been added and removed in the experimental snapshots of Minecraft 1.21.
+
+![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/copper_door.png) ![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/copper_trapdoor.png)
+
+## Copper Grates
+You can craft 4 copper grates using 4 copper blocks, but sometimes you don't need that many. We've added a recipe resulting in just 1 copper grate, utilizing 8 copper ingots.
+
+![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/copper_grate_from_copper_ingot.png)
+
+## Horse Armor
+Previously obtainable only through chests in structures, we've added a crafting recipe for horse armor, providing players with an alternative means of acquiring these items.
+
+![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/diamond_horse_armor.png) ![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/gold_horse_armor.png) ![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/iron_horse_armor.png) 
+
+## Enchanted Golden Apple
+A recipe removed in Minecraft's early days, we've reintroduced it with adjustments to make it more challenging to craft, thereby compensating for its overpower.
+> Gold for Absorption, Ghast Tear for Regeneration, Magma Cream for Fire Resistance and Turtle Scute for Resistance
+
+![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/enchanted_golden_apple.png)
+
+## Experience Bottle
+A highly useful item but rarely found in the game. Now, using Sculk, you can store experience in bottles for later use.
+
+![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/experience_bottle_from_sculk.png) ![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/experience_bottle_from_sculk_catalyst.png) ![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/experience_bottle_from_sculk_sensor.png) ![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/experience_bottle_from_sculk_shrieker.png)
+
+## Detector Rail
+A frequently overlooked item in the game, yet incredibly useful. Now, you can use any pressure plate instead of just stone pressure plates in its recipe.
+
+![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/detector_rail_using_iron_pressure_plate.png)
+![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/detector_rail_using_iron_pressure_plate.png)
+
 # Smelting, Blasting and Smoking
 Grid enhances inventory management in Minecraft by introducing smelting, blasting, and smoking recipes that allow for the simultaneous modification of multiple items. Unlike vanilla Minecraft, where smelting ores is a one-by-one process, Grid streamlines this task by enabling players to smelt raw ore blocks directly into the actual ore blocks, albeit with a slight time delay as compensation. This innovation not only saves time but also promotes efficient inventory management, empowering players to focus on exploration and crafting without the burden of tedious, manual processes.
 

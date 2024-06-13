@@ -154,8 +154,27 @@ We've replaced iron with copper in this recipe, providing an additional use for 
 
 ![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/tripwire_hook.png)
 
+## Unstle TNT (Custom Recipe)
+This is one of the recipes we've added for fun. Using redstone instead of gunpowder in the center slot, you can craft a TNT that explodes when you attempt to break it.
+
+![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/unstable_tnt.png)
+
+## Wheat Seeds
+We've created this recipe to save players the time of searching for wheat seeds by breaking grass throughout the world.
+
+![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/wheat_seeds_from_short_grass.png)
+![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/wheat_seeds_from_fern.png)
+![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/wheat_seeds_from_tall_grass.png)
+![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/wheat_seeds_from_wheat.png)
+
 # Smelting, Blasting and Smoking
 Grid enhances inventory management in Minecraft by introducing smelting, blasting, and smoking recipes that allow for the simultaneous modification of multiple items. Unlike vanilla Minecraft, where smelting ores is a one-by-one process, Grid streamlines this task by enabling players to smelt raw ore blocks directly into the actual ore blocks, albeit with a slight time delay as compensation. This innovation not only saves time but also promotes efficient inventory management, empowering players to focus on exploration and crafting without the burden of tedious, manual processes. 
+
+## Ore Blocks from Raw Ore Blocks
+We've added this smelting/blasting recipe to make the conversion faster and more compact. Now, you can smelt 9 raw ores at once by smelting a single raw ore block in the furnace.
+
+![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/smelting/copper_block_from_raw_copper_block.png)
+![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/smelting/copper_block_from_raw_copper_block.png)
 
 # Stonecutting
 Grid significantly enhances the effectiveness and efficiency of the stonecutting process in Minecraft by optimizing the transformation of certain items. With only one slot and no need to arrange items in a grid, the stonecutter becomes a valuable tool for rapid crafting. This feature allows players to quickly input items and retrieve the results without the hassle of crafting grids. Moreover, the stonecutter enables the creation of block variations in more specific quantities, catering to individual player needs. For instance, while Grid's crafting recipe for trapdoors yields 32 units, which may overwhelm some players, using the stonecutter allows for a more tailored output, producing just 5 trapdoors per block. This customization not only saves time but also enhances the overall crafting experience, empowering players to efficiently manage their resources and focus on exploration and creativity.

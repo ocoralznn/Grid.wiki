@@ -1,11 +1,6 @@
 # Crafting
 Grid revolutionizes Minecraft's crafting recipes with a focus on player experience and logical calculations. Gone are the days of inefficient crafting; Grid introduces quality-of-life improvements by reimagining recipes based on player experience and logical considerations. For instance, the vanilla Minecraft recipe for trapdoors yields only two units, but with Grid, players can expect a more intuitive crafting experience, where the size and quantity of ingredients directly correlate to the output. With Grid, crafting becomes a more streamlined and logical process, enhancing the overall gameplay experience for all players.
 
-## Doors and Trapdoors 
-The quantity of the resulting doors and trapdoors in recipes made from blocks has been adjusted based on calculations of the quantity/size of the blocks used in the recipe.
-
-![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/gen_doors_from_block.png) ![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/gen_trapdoors_from_block.png)
-
 ## Stairs
 The quantity of the resulting stairs in recipes has been adjusted based on calculations of the quantity/size of the blocks used in the recipe.
 
@@ -16,6 +11,21 @@ The quantity of resulting hanging sign recipes has been adjusted based on a logi
 > Standard sign recipes uses 6 planks and results in 3 signs. Stripped logs results in 4 planks per log. Hanging sign recipes uses 6 stripped logs. Consequently, it has been calculated that the resulting quantity of hanging signs should be 12.
 
 ![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/oak_hanging_sign.png)
+
+## Doors and Trapdoors
+The quantity of the resulting doors and trapdoors in recipes made from blocks has been adjusted based on calculations of the quantity/size of the blocks used in the recipe.
+
+![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/gen_doors_from_block.png) ![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/gen_trapdoors_from_block.png)
+
+### Copper Doors and Copper Trapdoors
+We've decided to reintroduce the recipes that utilizes copper blocks, which had been added and removed in the experimental snapshots of Minecraft 1.21.
+
+![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/copper_door.png) ![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/copper_trapdoor.png)
+
+### Iron Door and Iron Trapdoors
+Also for consistency with the copper door and trapdoors, we've added a recipe using iron blocks. Additionally, we've adjusted the quantity of resulting doors and trapdoors in the recipes using iron ingots.
+
+![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/iron_door_from_iron_block.png) ![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/iron_trapdoor_from_iron_block.png)
 
 ## Carpets
 The quantity of the resulting carpets in recipes has been adjusted based on calculations of the quantity/size of the blocks used in the recipe.
@@ -30,16 +40,7 @@ To address the challenge of finding desired paintings, it is now possible to cra
 *This is an illustrative image. Grid does not add any kind of custom texture. The used asset is from [Visual Paintings](https://modrinth.com/resourcepack/visual-paintings).*
 
 ## Rods, Sticks and Handles
-Despite sticks being ubiquitous in Minecraft, it can be tiresome to gather them. Therefore, it's now possible to use [alternative items](#alternative-items) as substitutes for sticks in [various recipes](#affected_recipes).
-
-### Alternative items
-- Bamboo
-- Bone
-- Blaze Rod
-- Breeze Rod
-- Stick
-
-### Affected recipes
+Despite sticks being ubiquitous in Minecraft, it can be tiresome to gather them. Therefore, it's now possible to use alternative items as substitutes for sticks in various recipes;
 
 ![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/arrow.png) ![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/gen_axe_recipe.png) ![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/bow.png) ![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/brush.png) ![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/campfire.png) ![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/crossbow.png) ![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/fishing_rod.png) ![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/gen_hoe_recipe.png) ![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/gen_pickaxe_recipe.png) ![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/redstone_torch.png) ![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/gen_shovel_recipe.png) ![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/soul_campfire.png) ![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/soul_torch.png) ![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/gen_sword_recipe.png) ![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/torch.png) ![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/tripwire_hook.png)
 
@@ -67,11 +68,6 @@ Often seen as more of a decorative armor due to its limited protection, chainmai
 This recipe, for some reason, yields 4 bulbs while only using 3 blocks in its composition. We've adjusted the quantity of blocks and other materials in the recipe to ensure consistency.
 
 ![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/copper_bulb.png)
-
-## Copper Doors and Copper Trapdoors
-We've decided to reintroduce the recipes that utilizes copper blocks, which had been added and removed in the experimental snapshots of Minecraft 1.21.
-
-![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/copper_door.png) ![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/copper_trapdoor.png)
 
 ## Copper Grates
 You can craft 4 copper grates using 4 copper blocks, but sometimes you don't need that many. We've added a recipe resulting in just 1 copper grate, utilizing 8 copper ingots.
@@ -104,11 +100,6 @@ Maintaining consistency with copper grates, we've added a recipe that allows for
 
 ![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/iron_bars_from_iron_block.png) ![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/iron_bars_from_iron_ingot.png)
 
-## Iron Door and Iron Trapdoors
-Also for consistency with the copper door and trapdoors, we've added a recipe using iron blocks. Additionally, we've adjusted the quantity of resulting doors and trapdoors in the recipes using iron ingots.
-
-![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/iron_door_from_iron_block.png) ![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/iron_trapdoor_from_iron_block.png)
-
 ## Jukebox
 A fun decorative block that incorporates a diamond into its recipe, mirroring its real-life counterpart, which uses a small diamond tip to play records. To retain the diamond requirement while making the block "less valuable", we've adjusted the recipe to yield 8 jukeboxes.
 
@@ -129,8 +120,43 @@ While it was possible to craft a nether wart block using 9 nether warts, it wasn
 
 ![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/nether_wart.png)
 
+## Powered Rail
+We've replaced gold with copper in the powered rail recipe for two reasons: to give copper more utility and because copper is more commonly associated with conducting energy.
+
+![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/powered_rail.png)
+
+## Recovery Compass
+We've added an alternative recipe for this item, crafting the recovery compass in a single step, rather than requiring two separate recipes, simplifying the crafting process. Note that the vanilla recipe still exists.
+
+![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/recovery_compass.png)
+
+## Saddle
+We've created a crafting recipe for the saddle, which was previously only obtainable by finding it in structure chests.
+
+![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/saddle.png)
+
+## Snow
+By applying logic and calculations, we've adjusted the ingredients and output quantities to make the snow recipe more sensible and consistent.
+
+![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/snow.png)
+
+## Spawner
+The recipe for the Spawner was initially added for decorative purposes, as the block isn't useful without a Spawn Egg. However, following Grid's release, we've decided to include spawn eggs in structure chests with a rare chance, enhancing the utility of the spawner block.
+
+![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/spawner.png)
+
+## Stick (From Bamboo)
+To maintain consistency with other Grid recipes, we've adjusted the output quantity for this recipe.
+
+![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/stick_from_bamboo.png)
+
+## Tripwire Hook
+We've replaced iron with copper in this recipe, providing an additional use for copper.
+
+![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/tripwire_hook.png)
+
 # Smelting, Blasting and Smoking
-Grid enhances inventory management in Minecraft by introducing smelting, blasting, and smoking recipes that allow for the simultaneous modification of multiple items. Unlike vanilla Minecraft, where smelting ores is a one-by-one process, Grid streamlines this task by enabling players to smelt raw ore blocks directly into the actual ore blocks, albeit with a slight time delay as compensation. This innovation not only saves time but also promotes efficient inventory management, empowering players to focus on exploration and crafting without the burden of tedious, manual processes.
+Grid enhances inventory management in Minecraft by introducing smelting, blasting, and smoking recipes that allow for the simultaneous modification of multiple items. Unlike vanilla Minecraft, where smelting ores is a one-by-one process, Grid streamlines this task by enabling players to smelt raw ore blocks directly into the actual ore blocks, albeit with a slight time delay as compensation. This innovation not only saves time but also promotes efficient inventory management, empowering players to focus on exploration and crafting without the burden of tedious, manual processes. 
 
 # Stonecutting
 Grid significantly enhances the effectiveness and efficiency of the stonecutting process in Minecraft by optimizing the transformation of certain items. With only one slot and no need to arrange items in a grid, the stonecutter becomes a valuable tool for rapid crafting. This feature allows players to quickly input items and retrieve the results without the hassle of crafting grids. Moreover, the stonecutter enables the creation of block variations in more specific quantities, catering to individual player needs. For instance, while Grid's crafting recipe for trapdoors yields 32 units, which may overwhelm some players, using the stonecutter allows for a more tailored output, producing just 5 trapdoors per block. This customization not only saves time but also enhances the overall crafting experience, empowering players to efficiently manage their resources and focus on exploration and creativity.

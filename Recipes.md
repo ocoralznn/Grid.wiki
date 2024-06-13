@@ -178,9 +178,26 @@ We've added this smelting/blasting recipe to make the conversion faster and more
 ![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/smelting/gold_block_from_raw_gold_block.png)
 
 ## Rotten Flesh
-This is one of the most useless items in the game. We've added a use for it; now it can be smelted into leather in a furnace.
+This is one of the most useless items in the game. We've added a use for it; now it can be smelted into leather in a furnace or smoker.
 
 ![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/smelting/leather.png)
 
 # Stonecutting
 Grid significantly enhances the effectiveness and efficiency of the stonecutting process in Minecraft by optimizing the transformation of certain items. With only one slot and no need to arrange items in a grid, the stonecutter becomes a valuable tool for rapid crafting. This feature allows players to quickly input items and retrieve the results without the hassle of crafting grids. Moreover, the stonecutter enables the creation of block variations in more specific quantities, catering to individual player needs. For instance, while Grid's crafting recipe for trapdoors yields 32 units, which may overwhelm some players, using the stonecutter allows for a more tailored output, producing just 5 trapdoors per block. This customization not only saves time but also enhances the overall crafting experience, empowering players to efficiently manage their resources and focus on exploration and creativity.
+
+## Wood Variants
+We've made carpentry easier in Minecraft. Now, you can use logs and planks to craft slabs, stairs, doors, and wooden trapdoors in the stonecutter.
+
+![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/stonecutting/oak_recipes/log.png)
+![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/stonecutting/oak_recipes/stripped_log.png)
+![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/stonecutting/oak_recipes/wood.png)
+![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/stonecutting/oak_recipes/stripped_wood.png)
+![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/stonecutting/oak_recipes/plank.png)
+
+## Iron Variants
+Since copper and all its variants have recipes in the stonecutter, we've added recipes for iron variants as well. Additionally, we've included a custom recipe:
+
+### Vertical Iron Trapdoor (Custom Recipe)
+As iron trapdoors cannot be manually interacted with, we've introduced this decorative recipe resulting in a vertical iron trapdoor.
+
+![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/stonecutting/iron_block.png)

@@ -174,7 +174,13 @@ Grid enhances inventory management in Minecraft by introducing smelting, blastin
 We've added this smelting/blasting recipe to make the conversion faster and more compact. Now, you can smelt 9 raw ores at once by smelting a single raw ore block in the furnace.
 
 ![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/smelting/copper_block_from_raw_copper_block.png)
-![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/smelting/copper_block_from_raw_copper_block.png)
+![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/smelting/iron_block_from_raw_iron_block.png)
+![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/smelting/gold_block_from_raw_gold_block.png)
+
+## Rotten Flesh
+This is one of the most useless items in the game. We've added a use for it; now it can be smelted into leather in a furnace.
+
+![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/smelting/leather.png)
 
 # Stonecutting
 Grid significantly enhances the effectiveness and efficiency of the stonecutting process in Minecraft by optimizing the transformation of certain items. With only one slot and no need to arrange items in a grid, the stonecutter becomes a valuable tool for rapid crafting. This feature allows players to quickly input items and retrieve the results without the hassle of crafting grids. Moreover, the stonecutter enables the creation of block variations in more specific quantities, catering to individual player needs. For instance, while Grid's crafting recipe for trapdoors yields 32 units, which may overwhelm some players, using the stonecutter allows for a more tailored output, producing just 5 trapdoors per block. This customization not only saves time but also enhances the overall crafting experience, empowering players to efficiently manage their resources and focus on exploration and creativity.

@@ -154,7 +154,7 @@ We've replaced iron with copper in this recipe, providing an additional use for 
 
 ![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/tripwire_hook.png)
 
-## Unstle TNT (Custom Recipe)
+## Unstable TNT (Custom Recipe)
 This is one of the recipes we've added for fun. Using redstone instead of gunpowder in the center slot, you can craft a TNT that explodes when you attempt to break it.
 
 ![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/unstable_tnt.png)

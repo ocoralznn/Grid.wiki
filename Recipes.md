@@ -8,7 +8,6 @@ The quantity of the resulting stairs in recipes has been adjusted based on calcu
 
 ## Hanging Signs
 The quantity of resulting hanging sign recipes has been adjusted based on a logical comparison with regular signs.
-> Standard sign recipes uses 6 planks and results in 3 signs. Stripped logs results in 4 planks per log. Hanging sign recipes uses 6 stripped logs. Consequently, it has been calculated that the resulting quantity of hanging signs should be 12.
 
 ![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/oak_hanging_sign.png)
 

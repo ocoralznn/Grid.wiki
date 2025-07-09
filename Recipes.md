@@ -104,11 +104,6 @@ A fun decorative block that incorporates a diamond into its recipe, mirroring it
 
 ![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/jukebox.png)
 
-## Lodestone
-Similarly to the Jukebox, we didn't want to remove the netherite ingot from the recipe. Therefore, we adjusted the recipe to yield 8 lodestones instead.
-
-![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/lodestone.png)
-
 ## Name Tag
 A useful item that not only allows for indentifying your in-game companions, but also prevents named entities from despawning. Previously obtainable only through chests in structures, we've added a crafting recipe that maintains its rarity while making it slightly more accessible than before.
 
@@ -128,11 +123,6 @@ We've replaced gold with copper in the powered rail recipe for two reasons: to g
 We've added an alternative recipe for this item, crafting the recovery compass in a single step, rather than requiring two separate recipes, simplifying the crafting process. Note that the vanilla recipe still exists.
 
 ![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/recovery_compass.png)
-
-## Saddle
-We've created a crafting recipe for the saddle, which was previously only obtainable by finding it in structure chests.
-
-![](https://github.com/Kyubion-Studios/Grid-Branding/blob/main/media/crafting/saddle.png)
 
 ## Snow
 By applying logic and calculations, we've adjusted the ingredients and output quantities to make the snow recipe more sensible and consistent.
